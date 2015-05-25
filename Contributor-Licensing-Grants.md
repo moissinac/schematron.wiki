@@ -1,4 +1,4 @@
-Contributor Licensing Grants
+# Contributor Licensing Grants
 The Schematron code on Google Code will use the MIT license. However, it can also be made available under any other OSI license if necessary and convenient on request. The code has been copyright Rick Jellife or joint as Rick Jelliffe and Academia Sinica Computing Centre.
 
 Prior to being hosted on Google Code, the Schematron code has used the very similar zlib/libpng license (and at one stage the Artistic license.) Code and bug fixes contributed over the years by users has been incorporated with implied contributor permission under those licenses.
